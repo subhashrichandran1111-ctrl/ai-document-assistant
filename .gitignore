@@ -1,5 +1,6 @@
 # Generated extracted text
 data/*.txt
+data/*.pdf
 
 # Generated vector store
 vectorstore/
