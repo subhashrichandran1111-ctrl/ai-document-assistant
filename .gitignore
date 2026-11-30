@@ -1,6 +1,13 @@
+# Generated extracted text
+data/*.txt
+
+# Generated vector store
+vectorstore/
+
+# Python environment
 .venv/
 __pycache__/
 *.pyc
+
+# Secrets
 .env
-vectorstore/
-chroma.sqlite3
